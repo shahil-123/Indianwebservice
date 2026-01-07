@@ -1,0 +1,11 @@
+.contacttable{
+    padding-top: 6rem;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+input[type='checkbox']{
+    width: 12px!important;
+}
+.first{
+    text-align: center!important;
+}

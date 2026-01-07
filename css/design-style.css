@@ -1,0 +1,26 @@
+*{
+                    font-family: Verdana, Geneva, Tahoma, sans-serif;
+                      font-weight: normal;
+                  }
+                  .img-thumbnail{
+                    transition: .2s linear;
+                  }
+                  .img-thumbnail:hover{
+                    transform: scale(1.1);
+                  }
+                  /* Custom CSS for modal */
+              .modal-body {
+               background: rgba(255, 32, 210, 0.42); /* Change the background color as desired */
+                padding: 0;
+              
+                
+              }
+              
+              
+              .modal-content {
+                border: none;
+              }
+              
+              .modal-title {
+                color: #fff; /* Change the title text color as desired */
+              }

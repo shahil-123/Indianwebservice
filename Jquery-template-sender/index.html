@@ -1,0 +1,123 @@
+<html>
+
+<head>
+	<title>Data Table</title>
+	<script src="js/jquery.js"></script>
+	<script src="media/js/jquery.dataTables.min.js"></script>
+	<link href="media/css/jquery.dataTables.min.css" rel="stylesheet">
+	<script>
+		$(document).ready(function () {
+			$("#myTable").dataTable();
+		});
+
+	</script>
+	<style>
+		tr {
+			text-align: center !important;
+		}
+		.primary{
+			background-color: blue;
+			color: white;
+			padding: 10px;
+			border-radius: 5px;
+			margin-top: 20px;
+			cursor: pointer;
+		}
+		.send-btn{
+			justify-content: right;
+			text-align: right;
+		}
+		.danger{
+			background-color:Red;
+			color: white;
+			padding: 10px;
+			border-radius: 5px;
+			margin-top: 20px;
+			cursor: pointer;
+		}
+		.orange{
+			background-color:rgb(255, 157, 0);
+			color: white;
+			padding: 10px;
+			border-radius: 5px;
+			margin-top: 20px;
+			cursor: pointer;
+		}
+		.green{
+			
+			background-color:green;
+			color: white;
+			padding: 10px;
+			border-radius: 5px;
+			margin-top: 20px;
+			cursor: pointer;
+		
+		}
+	</style>
+</head>
+
+<body>
+	<section style="height: 80%; width: 80%; border: 2px solid black; padding: 20px !important;">
+		<table id="myTable" class="table-responsive">
+			<thead>
+				<tr>
+					<th>S.no</th>
+					<th>Name</th>
+					<th>Email</th>
+					<th>Mobile no</th>
+					<th>Date</th>
+				</tr>
+
+			</thead>
+			<tbody>
+				<tr>
+					<td>1</td>
+					<td>Ajay Suneja</td>
+					<td>ajay12@xyz.com</td>
+					<td>9238920293</td>
+					<td>15 may,18</td>
+
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>Sandip</td>
+					<td>xyz@houseofmusa.com</td>
+					<td>9238094239</td>
+					<td>18 may,18</td>
+				</tr>
+				<tr>
+					<td>3</td>
+					<td>Sangeeta</td>
+					<td>sgeeta456@gmail.com</td>
+					<td>9238094348</td>
+					<td>16 may,20</td>
+				</tr>
+				<tr>
+					<td>4</td>
+					<td>Alija</td>
+					<td>alija112@hotmail.com</td>
+					<td>9238096556</td>
+					<td>10 may,22</td>
+				</tr>
+				<tr>
+					<td>5</td>
+					<td>Kalia </td>
+					<td>kalia123@gmail.com</td>
+					<td>9238096556</td>
+					<td>10 may,22</td>
+				</tr>
+			</tbody>
+		</table>
+	</section>
+	<div style="display: flex; justify-content: space-around;">
+<button class="primary"> test template </button>
+<div class="send-btn">
+	<button class="Danger"> Click to Send Template to subscribers </button>
+	<button class="orange"> Total sent mails 100</button>
+	<button class="Green"> Total Left Subscribers 10200 </button>
+	
+</div>
+</div>
+</body>
+
+</html>
